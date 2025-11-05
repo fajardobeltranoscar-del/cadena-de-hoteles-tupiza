@@ -1,0 +1,133 @@
+body {
+    font-family: Arial, sans-serif;
+    background: rgb(151, 61, 61);
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: azure;
+}
+
+.hotel {
+    background: rgb(244, 244, 255);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 25px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hotel:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.hotel h2 {
+    margin-top: 0;
+    color: #0071c2;
+    font-size: 22px;
+}
+
+.estrellas {
+    font-size: 20px;
+    color: #f5c518;
+}
+
+.estrellas::before {
+    content: "★★★★★";
+    letter-spacing: 3px;
+    background: linear-gradient(
+        90deg,
+        #f5c518 calc(var(--puntuacion, 0) * 20%),
+        #ccc calc(var(--puntuacion, 0) * 20%)
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.ubicacion {
+    color: #0f0f0f;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.opiniones {
+    margin-top: 15px;
+    padding: 10px;
+    background: #e4e2da;
+    border-left: 4px solid #0071c2;
+    border-radius: 6px;
+}
+
+.opiniones strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.opiniones p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* === Diseño responsivo === */
+
+/* Tablets */
+@media (max-width: 992px) {
+    body {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .hotel {
+        padding: 15px;
+    }
+
+    .hotel img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+    }
+
+    .hotel {
+        padding: 10px;
+    }
+
+    .hotel img {
+        width: 100%;
+        height: auto;
+    }
+
+    .opiniones {
+        padding: 8px;
+    }
+
+    .opiniones p,
+    .ubicacion {
+        font-size: 13px;
+    }
+
+    a {
+        display: inline-block;
+        margin-top: 8px;
+        font-size: 14px;
+    }
+}
